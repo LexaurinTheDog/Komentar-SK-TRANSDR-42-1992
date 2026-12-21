@@ -8,7 +8,7 @@
 - **Názov:** zákon o úprave majetkových vzťahov a vyporiadaní majetkových nárokov v družstvách
 - **Prijatý:** 21. 12. 1991 Federálnym zhromaždením Českej a Slovenskej Federatívnej Republiky
 - **Účinnosť:** dňom vyhlásenia (§ 35); prvé znenie je podľa histórie predpisu na Slov-Lexe účinné od 28. 1. 1992
-- **Zmeny podľa histórie predpisu na Slov-Lexe:** zákon č. 297/1992 Zb., zákon č. 496/1992 Zb., zákon č. 182/1993 Z. z., zákon č. 264/1995 Z. z., zákon č. 218/1997 Z. z., zákon č. 566/2001 Z. z., zákon č. 3/2005 Z. z. a zákon č. 659/2007 Z. z.
+- **Zmeny podľa histórie predpisu na Slov-Lexe:** zákonné opatrenie Predsedníctva Federálneho zhromaždenia č. 297/1992 Zb., zákon č. 496/1992 Zb., zákon č. 182/1993 Z. z., zákon č. 264/1995 Z. z., nález Ústavného súdu Slovenskej republiky č. 218/1997 Z. z. (vo veci nesúladu § 17f tretej vety v znení zákona č. 264/1995 Z. z. s Ústavou Slovenskej republiky), zákon č. 566/2001 Z. z., zákon č. 3/2005 Z. z. a zákon č. 659/2007 Z. z.
 - **Komentované konsolidované znenie účinné od:** 1. 1. 2008 (verzia 20080101)
 - **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/1992/42/20080101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1992/42/ZZ_1992_42_20080101.pdf)
 - **Budúce znenia:** ku dňu spracovania (21. 12. 2026) nie sú evidované

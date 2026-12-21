@@ -290,6 +290,8 @@ Druhý odsek upravuje premenu podielnických listov na členské vklady. Podieln
 
 Premenené listy sa podľa § 17e ods. 4 považujú za zrušené a družstvo to oznámi centrálnemu depozitárovi.
 
+História predpisu na Slov-Lexe eviduje k tomuto ustanoveniu nález Ústavného súdu Slovenskej republiky č. 218/1997 Z. z. vo veci vyslovenia nesúladu tretej vety § 17f v znení zákona č. 264/1995 Z. z. s Ústavou Slovenskej republiky. Komentované znenie obsahuje len text uvedený vyššie; výklad sa preto obmedzuje naň a obsah dotknutej vety nerekonštruuje.
+
 Príklad: Podielnik s listami v hodnote 40 000 požiada o členstvo do 30 dní od splatnosti; ak stanovy určujú, že do nedeliteľného fondu ide 25 %, započíta sa mu na členský vklad 30 000.
 
 ### § 17g — Podielnické listy členov družstva
